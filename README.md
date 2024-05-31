@@ -1,4 +1,4 @@
-## I'm a BSc in Physics, Developer, Writer, YouTuber and Teacher!!
+## I'm a PhD(c) in Physics, Developer, Writer, YouTuber and Teacher!!
 
 <a href="https://www.youtube.com/c/floresenhalloween">
   <img align="center" src="https://github-readme-stats.vercel.app/api?username=fbientrigo&show_icons=true&theme=synthwave" />
