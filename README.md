@@ -8,21 +8,21 @@ My work sits mainly at the intersection of **physics, software, hardware, and ed
 
 ## Featured projects
 
-> ### 🔬 [LLP Recast Explorer](https://github.com/fbientrigo/atlas_recast_viewer)
+> ### [LLP Recast Explorer](https://github.com/fbientrigo/atlas_recast_viewer)
 > **Scientific analysis · ATLAS · HEP**
 >
 > Interactive scientific viewer for an ATLAS displaced-vertex + jets recast, connecting validated cutflows, decay geometry, weighted event populations, and selection logic.
 >
 > `Python` · `TypeScript` · `Particle Physics` · `Scientific Visualization`
 
-> ### 🎓 [SimulaGPU](https://github.com/fbientrigo/simulagpu)
+> ### [SimulaGPU](https://github.com/fbientrigo/simulagpu)
 > **Education · GPU computing · CUDA**
 >
 > Interactive platform for learning GPU and parallel programming in Spanish through visual models, C++/CUDA examples, tested exercises, and reproducible lessons.
 >
 > `C++` · `CUDA` · `Vue` · `Education`
 
-> ### ⚙️ [ATLAS FPGA / TGC monitoring](https://github.com/fbientrigo/atlasfpga_continuous_tcp)
+> ### [ATLAS FPGA / TGC monitoring](https://github.com/fbientrigo/atlasfpga_continuous_tcp)
 > **FPGA · SoC · Detector instrumentation**
 >
 > Firmware and software for Zynq/CPLD-based detector instrumentation, continuous acquisition, and monitoring.
@@ -32,7 +32,7 @@ My work sits mainly at the intersection of **physics, software, hardware, and ed
 ## Explore by area
 
 <details>
-<summary><strong>🔬 Scientific analysis & particle physics</strong></summary>
+<summary><strong>Scientific analysis & particle physics</strong></summary>
 
 <br>
 
@@ -43,7 +43,7 @@ My work sits mainly at the intersection of **physics, software, hardware, and ed
 </details>
 
 <details>
-<summary><strong>🎓 Education & scientific computing</strong></summary>
+<summary><strong>Education & scientific computing</strong></summary>
 
 <br>
 
@@ -54,7 +54,7 @@ My work sits mainly at the intersection of **physics, software, hardware, and ed
 </details>
 
 <details>
-<summary><strong>⚙️ FPGA, SoC & detector instrumentation</strong></summary>
+<summary><strong>FPGA, SoC & detector instrumentation</strong></summary>
 
 <br>
 
@@ -64,7 +64,7 @@ My work sits mainly at the intersection of **physics, software, hardware, and ed
 </details>
 
 <details>
-<summary><strong>🧠 Machine learning & research tooling</strong></summary>
+<summary><strong>Machine learning & research tooling</strong></summary>
 
 <br>
 
