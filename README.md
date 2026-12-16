@@ -8,26 +8,26 @@ My work sits mainly at the intersection of **physics, software, hardware, and ed
 
 ## Featured projects
 
-> ### [LLP Recast Explorer](https://github.com/fbientrigo/atlas_recast_viewer)
-> **Scientific analysis · ATLAS · HEP**
+> ### [ATLAS EMC](https://github.com/fbientrigo/atlas_emc)
+> **FPGA · Detector instrumentation · Data acquisition**
 >
-> Interactive scientific viewer for an ATLAS displaced-vertex + jets recast, connecting validated cutflows, decay geometry, weighted event populations, and selection logic.
+> Firmware and software tools for the ATLAS TGC Charge Monitoring system, including EMP/lpGBT readout, FIFO acquisition, register access, and hardware diagnostics.
 >
-> `Python` · `TypeScript` · `Particle Physics` · `Scientific Visualization`
+> `FPGA` · `Vivado` · `Python` · `Embedded Systems`
 
 > ### [SimulaGPU](https://github.com/fbientrigo/simulagpu)
-> **Education · GPU computing · CUDA**
+> **GPU computing · CUDA · Education**
 >
 > Interactive platform for learning GPU and parallel programming in Spanish through visual models, C++/CUDA examples, tested exercises, and reproducible lessons.
 >
 > `C++` · `CUDA` · `Vue` · `Education`
 
-> ### [ATLAS FPGA / TGC monitoring](https://github.com/fbientrigo/atlasfpga_continuous_tcp)
-> **FPGA · SoC · Detector instrumentation**
+> ### [DiHiggs / 2HDM](https://github.com/fbientrigo/dihiggs)
+> **Particle physics · Higgs phenomenology · Scientific computing**
 >
-> Firmware and software for Zynq/CPLD-based detector instrumentation, continuous acquisition, and monitoring.
+> Reproducible evaluation and parameter-scan workflows for Two-Higgs-Doublet Models (2HDM), including theoretical constraints, decay widths, branching ratios, and particle lifetimes.
 >
-> `VHDL` · `Zynq` · `Vivado` · `Embedded Systems`
+> `C++` · `Python` · `2HDMC` · `High-Energy Physics`
 
 ## Explore by area
 
@@ -36,9 +36,9 @@ My work sits mainly at the intersection of **physics, software, hardware, and ed
 
 <br>
 
-- [**atlas_recast_viewer**](https://github.com/fbientrigo/atlas_recast_viewer) — interactive LLP recast exploration and scientific visualization.
+- [**dihiggs**](https://github.com/fbientrigo/dihiggs) — 2HDM model evaluation and parameter scans.
+- [**dihiggs_boundary**](https://github.com/fbientrigo/dihiggs_boundary) — theory and experimental-constraint data integration for parameter-space studies.
 - [**root-rag**](https://github.com/fbientrigo/root-rag) — evidence-grounded, version-aware retrieval for CERN ROOT and FairShip.
-- [**atlas_emc**](https://github.com/fbientrigo/atlas_emc) — scientific work around ATLAS detector and electronics studies.
 
 </details>
 
@@ -58,6 +58,7 @@ My work sits mainly at the intersection of **physics, software, hardware, and ed
 
 <br>
 
+- [**atlas_emc**](https://github.com/fbientrigo/atlas_emc) — EMP/lpGBT firmware, acquisition, and hardware diagnostics.
 - [**atlasfpga_continuous_tcp**](https://github.com/fbientrigo/atlasfpga_continuous_tcp) — continuous acquisition and detector monitoring.
 - [**atlasfpga_tcp**](https://github.com/fbientrigo/atlasfpga_tcp) — FPGA/SoC networking and readout development.
 
@@ -85,7 +86,7 @@ My work sits mainly at the intersection of **physics, software, hardware, and ed
 
 ## Current focus
 
-- Particle-physics analysis, simulation, and recasting workflows
+- Particle-physics analysis, model evaluation, and simulation
 - FPGA/SoC detector instrumentation
 - GPU and parallel computing
 - Scientific machine learning and research tooling
