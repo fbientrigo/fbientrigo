@@ -22,12 +22,12 @@ My work sits mainly at the intersection of **physics, software, hardware, and ed
 >
 > `C++` · `CUDA` · `Vue` · `Education`
 
-> ### [DiHiggs / 2HDM](https://github.com/fbientrigo/dihiggs)
-> **Particle physics · Higgs phenomenology · Scientific computing**
+> ### [SHiP Normalizing Flows](https://github.com/fbientrigo/ship-nf)
+> **Particle physics · Generative ML · Rare-event simulation**
 >
-> Reproducible evaluation and parameter-scan workflows for Two-Higgs-Doublet Models (2HDM), including theoretical constraints, decay widths, branching ratios, and particle lifetimes.
+> Utility-guided Normalizing Flows and surrogate models for adaptive simulation of muon-induced backgrounds in the SHiP experiment, with a complementary [FairShip integration pipeline](https://github.com/fbientrigo/ship-fs-pipeline).
 >
-> `C++` · `Python` · `2HDMC` · `High-Energy Physics`
+> `Python` · `PyTorch` · `Normalizing Flows` · `High-Energy Physics`
 
 ## Explore by area
 
@@ -36,6 +36,8 @@ My work sits mainly at the intersection of **physics, software, hardware, and ed
 
 <br>
 
+- [**ship-nf**](https://github.com/fbientrigo/ship-nf) — utility-guided generative models for rare-event simulation.
+- [**ship-fs-pipeline**](https://github.com/fbientrigo/ship-fs-pipeline) — FairShip integration, data provenance, and cutflow auditing.
 - [**dihiggs**](https://github.com/fbientrigo/dihiggs) — 2HDM model evaluation and parameter scans.
 - [**dihiggs_boundary**](https://github.com/fbientrigo/dihiggs_boundary) — theory and experimental-constraint data integration for parameter-space studies.
 - [**root-rag**](https://github.com/fbientrigo/root-rag) — evidence-grounded, version-aware retrieval for CERN ROOT and FairShip.
